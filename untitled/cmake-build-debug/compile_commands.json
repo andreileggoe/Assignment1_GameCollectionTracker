@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/andre/CLionProjects/untitled/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.3\\bin\\mingw\\bin\\C__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\main.cpp.obj -c C:\\Users\\andre\\CLionProjects\\untitled\\main.cpp",
+  "file": "C:/Users/andre/CLionProjects/untitled/main.cpp",
+  "output": "C:/Users/andre/CLionProjects/untitled/cmake-build-debug/CMakeFiles/untitled.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/andre/CLionProjects/untitled/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.3\\bin\\mingw\\bin\\C__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\Game.cpp.obj -c C:\\Users\\andre\\CLionProjects\\untitled\\Game.cpp",
+  "file": "C:/Users/andre/CLionProjects/untitled/Game.cpp",
+  "output": "C:/Users/andre/CLionProjects/untitled/cmake-build-debug/CMakeFiles/untitled.dir/Game.cpp.obj"
+}
+]
